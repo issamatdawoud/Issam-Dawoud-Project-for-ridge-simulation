@@ -1,0 +1,23 @@
+
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Ridge Regression Simulation: From R to Python"
+type: software
+authors:
+  - family-names: Dawoud
+    given-names: Issam
+version: 0.1.0
+date-released: 2026-12-11
+abstract: >
+  A simulation project comparing Ordinary Least Squares (OLS),
+  Hoerl-Kennard-Baldwin (HKB), and Lawless-Wang (LW) ridge
+  regression estimators using R and Python.
+keywords:
+  - Ridge regression
+  - Statistical simulation
+  - Ordinary Least Squares
+  - HKB estimator
+  - Lawless-Wang estimator
+  - Python
+  - R
+license: MIT
